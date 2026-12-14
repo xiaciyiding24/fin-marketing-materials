@@ -1,0 +1,407 @@
+# 金融营销素材来源注册表
+# 机构类型 type: fund=公募基金 wmc=理财子 broker_am=券商资管 media=财经媒体 regulator=监管/协会投教 platform=平台渠道
+# 渠道 channel: official_site/wechat/weibo/douyin/bilibili/xueqiu/tt_fund/ant_fortune/tx_licai/news_app/rss/search
+# collector: web=通用网页链接扫描  rss=RSS/Atom  search=搜索引擎发现(可选,默认关闭)
+# include_keywords 为空表示保留同域全部链接；enabled=false 表示默认跳过（如需公众号/短视频等需登录或 Playwright 的源）
+
+version: 2
+
+institutions:
+  # ---------------- 公募基金（20 家头部） ----------------
+  - name: 易方达基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.efunds.com.cn/"], include_keywords: []}
+      - {channel: wechat, collector: search, enabled: false, start_urls: [], include_keywords: ["易方达"], note: "公众号需搜狗/微信通道，默认关闭"}
+  - name: 华夏基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.chinaamc.com/"], include_keywords: []}
+  - name: 广发基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.gffunds.com.cn/"], include_keywords: []}
+  - name: 南方基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.nffund.com/"], include_keywords: []}
+  - name: 汇添富基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.99fund.com/"], include_keywords: []}
+  - name: 富国基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.fullgoal.com.cn/"], include_keywords: []}
+  - name: 嘉实基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.jsfund.cn/"], include_keywords: []}
+  - name: 博时基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.bosera.com/"], include_keywords: []}
+  - name: 招商基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cmfchina.com/"], include_keywords: []}
+  - name: 工银瑞信基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.icbccs.com.cn/"], include_keywords: []}
+  - name: 建信基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.ccbfund.cn/"], include_keywords: []}
+  - name: 鹏华基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.phfund.com.cn/"], include_keywords: []}
+  - name: 中欧基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.zofund.com/"], include_keywords: []}
+  - name: 银华基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.yhfund.com.cn/"], include_keywords: []}
+  - name: 交银施罗德基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.fund001.com/"], include_keywords: []}
+  - name: 景顺长城基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.igwfund.com/"], include_keywords: []}
+  - name: 兴证全球基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.xqfunds.com/"], include_keywords: []}
+  - name: 国泰基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.gtfund.com/"], include_keywords: []}
+  - name: 华安基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.huaan.com.cn/"], include_keywords: []}
+  - name: 天弘基金
+    type: fund
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.thfund.com.cn/"], include_keywords: []}
+
+  # ---------------- 理财子（15 家） ----------------
+  - name: 招银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://cmbwm.cmbchina.com/"], include_keywords: []}
+  - name: 工银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.icbc.com.cn/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 建信理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.ccb.com/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 中银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.boc.cn/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 农银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.abchina.com/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 交银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.bankcomm.com/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 光大理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cebbank.com/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 兴银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cib.com.cn/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 平安理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://wm.pingan.com/"], include_keywords: []}
+  - name: 信银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.citicbank.com/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 中邮理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.psbc.com/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 民生理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cmbc.com.cn/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 华夏理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.hxb.com.cn/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 浦银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.spdb.com.cn/"], include_keywords: ["理财", "投教", "产品"]}
+  - name: 南银理财
+    type: wmc
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.njcb.com.cn/"], include_keywords: ["理财", "投教", "产品"]}
+
+  # ---------------- 财经媒体（10 家） ----------------
+  - name: 中国基金报
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.chnfund.com/"], include_keywords: ["基金", "理财", "投教", "营销"]}
+  - name: 中国证券报
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cs.com.cn/"], include_keywords: ["基金", "理财", "投教"]}
+  - name: 上海证券报
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cnstock.com/"], include_keywords: ["基金", "理财", "投教"]}
+  - name: 证券时报
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.stcn.com/"], include_keywords: ["基金", "理财", "投教"]}
+  - name: 每日经济新闻
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.nbd.com.cn/"], include_keywords: ["基金", "理财"]}
+  - name: 财联社
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cls.cn/"], include_keywords: ["基金", "理财"]}
+  - name: 第一财经
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.yicai.com/"], include_keywords: ["基金", "理财"]}
+  - name: 21世纪经济报道
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.21jingji.com/"], include_keywords: ["基金", "理财"]}
+  - name: 金融界
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.jrj.com.cn/"], include_keywords: ["基金", "理财"]}
+  - name: 华尔街见闻
+    type: media
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://wallstreetcn.com/"], include_keywords: ["基金", "理财"]}
+
+  # ---------------- 监管/协会投教（6 家） ----------------
+  - name: 中国证券投资基金业协会
+    type: regulator
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.amac.org.cn/"], include_keywords: ["投教", "投资者", "教育", "宣传"]}
+  - name: 中国投资者网
+    type: regulator
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.investor.org.cn/"], include_keywords: []}
+  - name: 上交所投教
+    type: regulator
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://edu.sse.com.cn/"], include_keywords: []}
+  - name: 深交所投教
+    type: regulator
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://investor.szse.cn/"], include_keywords: []}
+  - name: 中国证监会
+    type: regulator
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.csrc.gov.cn/"], include_keywords: ["投保", "投教", "投资者"]}
+  - name: 中国证券业协会
+    type: regulator
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.sac.net.cn/"], include_keywords: ["投教", "投资者"]}
+
+  # ---------------- 平台渠道（4 家） ----------------
+  - name: 天天基金
+    type: platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://fund.eastmoney.com/"], include_keywords: ["活动", "新发", "投教", "直播"]}
+  - name: 蚂蚁财富
+    type: platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.antfortune.com/"], include_keywords: []}
+  - name: 腾讯理财通
+    type: platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://qian.qq.com/"], include_keywords: ["理财", "基金", "投教"]}
+  - name: 雪球
+    type: platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://xueqiu.com/"], include_keywords: ["基金", "理财", "投教"]}
+
+  # ---------------- 银行（15 家，理财/投教/公告频道） ----------------
+  - name: 工商银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.icbc.com.cn/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 建设银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.ccb.com/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 农业银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.abchina.com/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 中国银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.boc.cn/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 交通银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.bankcomm.com/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 邮储银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.psbc.com/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 招商银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cmbchina.com/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 平安银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://bank.pingan.com/"], include_keywords: ["理财", "投教", "基金"]}
+  - name: 中信银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.citicbank.com/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 光大银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cebbank.com/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 民生银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cmbc.com.cn/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 浦发银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.spdb.com.cn/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 兴业银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cib.com.cn/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 华夏银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.hxb.com.cn/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+  - name: 广发银行
+    type: bank
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cgbchina.com.cn/"], include_keywords: ["理财", "投教", "基金", "消保"]}
+
+  # ---------------- 保险公司（10 家） ----------------
+  - name: 中国人寿
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.chinalife.com.cn/"], include_keywords: ["投教", "消费者", "宣传", "活动", "品牌"]}
+  - name: 平安人寿
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://life.pingan.com/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+  - name: 太平洋保险
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cpic.com.cn/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+  - name: 泰康保险
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.taikang.com/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+  - name: 新华保险
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.newchinalife.com/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+  - name: 太平人寿
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://tplife.cntaiping.com/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+  - name: 中国人保
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.picc.com.cn/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+  - name: 友邦保险
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.aia.com.cn/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+  - name: 阳光保险
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.sinosig.com/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+  - name: 众安保险
+    type: insurance
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.zhongan.com/"], include_keywords: ["投教", "消费者", "宣传", "活动"]}
+
+  # ---------------- 第三方投教平台（10 家） ----------------
+  - name: 蚂蚁投教基地
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.antfortune.com/"], include_keywords: ["投教", "课堂", "科普", "理财"]}
+  - name: 天天基金投教
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://fund.eastmoney.com/"], include_keywords: ["投教", "课堂", "科普"]}
+  - name: 腾讯理财通投教
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://qian.qq.com/"], include_keywords: ["投教", "课堂", "科普", "防骗"]}
+  - name: 雪球学堂
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://xueqiu.com/"], include_keywords: ["学堂", "投教", "课堂", "科普"]}
+  - name: 且慢
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://qieman.com/"], include_keywords: ["投教", "课堂", "科普", "长文"]}
+  - name: 有知有行
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://youzhiyouxing.cn/"], include_keywords: ["投教", "课堂", "科普", "投资"]}
+  - name: 简七理财
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.jian7.com/"], include_keywords: [], note: "网址如有变更请用 sources add 修正"}
+  - name: 长投学堂
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.changtou.com/"], include_keywords: [], note: "网址如有变更请用 sources add 修正"}
+  - name: 韭圈儿
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.jiucaishuo.com/"], include_keywords: [], note: "网址如有变更请用 sources add 修正"}
+  - name: 理财魔方
+    type: edu_platform
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.licaimofang.com/"], include_keywords: ["投教", "课堂", "科普"]}
+
+  # ---------------- 券商资管（5 家） ----------------
+  - name: 东方证券资管
+    type: broker_am
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.dfzq.com.cn/"], include_keywords: ["资管", "投教", "东方红"]}
+  - name: 中信证券
+    type: broker_am
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.citics.com/"], include_keywords: ["资管", "投教", "财富管理"]}
+  - name: 华泰证券
+    type: broker_am
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.htsc.com.cn/"], include_keywords: ["资管", "投教", "涨乐"]}
+  - name: 国泰君安
+    type: broker_am
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.gtja.com/"], include_keywords: ["资管", "投教", "君弘"]}
+  - name: 中金公司
+    type: broker_am
+    channels:
+      - {channel: official_site, collector: web, enabled: true, start_urls: ["https://www.cicc.com/"], include_keywords: ["资管", "投教", "中金财富"]}
