@@ -1,0 +1,15 @@
+# Local runtime output
+output/
+config/user_sources.yaml
+
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
