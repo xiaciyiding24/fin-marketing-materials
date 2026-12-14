@@ -23,6 +23,8 @@
 
 [![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/fin-marketing-materials/releases/latest/download/fin-marketing-materials.zip) [![All Skills](https://img.shields.io/badge/All_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
 
+⭐ [喜欢就点个 Star / Star this repo](https://github.com/xiaciyiding24/fin-marketing-materials/stargazers) — 你的 Star 会帮助更多人发现这个 Skill。/ Your star helps more people discover it.
+
 **手动安装**：下载仓库或 Release ZIP 后，在仓库根目录执行：
 
 ```bash
