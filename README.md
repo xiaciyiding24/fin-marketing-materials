@@ -4,9 +4,9 @@
 
 ![封面：金融营销素材档案馆 — Finance Marketing Materials Collector](assets/cover.png)
 
-> **中文** | 金融营销素材档案馆：覆盖 95 家机构、9 类来源，自动完成三维分类、去重与归档，产出可追溯的 Word 分析报告 + ZIP 素材交付包，并可同步 10 类知识库目标。
+> **中文** · 金融营销素材收集：95 家机构、9 类来源，按类型 × 形式 × 渠道三维分类去重，输出 Word 报告与 ZIP 素材包
 >
-> **English** | Collect, classify and archive marketing, brand and investor-education materials from 95 organizations across 9 source categories. Produce a sourced Word report plus a ZIP delivery pack, then sync them to 10 kinds of knowledge-base targets.
+> **English** · Finance marketing collateral collector: 95 institutions, 9 source types, three-way classification and dedupe, Word reports and ZIP asset packs
 
 **中文** · [⚡ 30 秒上手](#quickstart) · [English ↓](#english) · [下载 ZIP](https://github.com/xiaciyiding24/fin-marketing-materials/releases/latest/download/fin-marketing-materials.zip)
 
