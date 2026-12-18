@@ -6,6 +6,9 @@ display_name_en: Fin Marketing Materials
 description_zh: "金融营销宣传物料收集整理：覆盖公募基金/理财子/银行/保险/券商资管/第三方投教平台的产品与投教素材，自动分类（类型×形式×渠道）去重归档，生成图文并茂 Word 报告与 zip 交付包并同步知识库。"
 description_en: "Collector and organizer for finance marketing collateral across mutual funds, wealth managers, banks, insurers, broker AM arms and investor-education platforms: auto-classification (type x format x channel), dedup archiving, illustrated Word reports, zip deliverables and knowledge-base sync."
 description: 金融营销宣传物料收集整理。覆盖公募基金、理财子、银行、保险公司、券商资管、第三方投教平台、财经媒体、监管/协会投教与平台渠道，采集产品营销、品牌营销、投教宣传素材，自动分类（类型×形式×渠道）、去重归档，生成趋势/来源/形式分析的图文并茂 Word 报告与 zip 交付包，并可同步到 ima/dify/Obsidian 等知识库建立关联关系；机构名单支持用户自行维护。当用户需要收集整理金融机构营销素材、做竞品营销分析、投教内容调研、交付素材包+分析报告或沉淀到知识库时使用。
+license: MIT
+author: "Skill of Me"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
 ---
 
 # fin-marketing-materials 金融营销素材收集整理
