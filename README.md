@@ -8,7 +8,7 @@
 >
 > **English** · Finance marketing collateral collector: 95 institutions, 9 source types, three-way classification and dedupe, Word reports and ZIP asset packs
 
-**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/fin-marketing-materials/releases/latest/download/fin-marketing-materials.zip) · [All 29 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
+**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/fin-marketing-materials/releases/latest/download/fin-marketing-materials.zip) · [All 30 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
 
 **中文** · [⚡ 30 秒上手](#quickstart) · [English ↓](#english) · [下载 ZIP](https://github.com/xiaciyiding24/fin-marketing-materials/releases/latest/download/fin-marketing-materials.zip)
 
